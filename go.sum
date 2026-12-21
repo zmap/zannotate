@@ -82,8 +82,8 @@ github.com/stretchr/testify v1.8.4/go.mod h1:sz/lmYIOXD/1dqDmKjjqLyZ2RngseejIcXl
 github.com/stretchr/testify v1.9.0/go.mod h1:r2ic/lqez/lEtzL7wO/rwa5dbSLXVDPFyf8C91i36aY=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
-github.com/weppos/publicsuffix-go v0.50.4-0.20260424101603-5ad6bdf70b02 h1:WzD4FW44vaYrEWibqJ4FQqgBBsNFcexMpaQyqMM44pM=
-github.com/weppos/publicsuffix-go v0.50.4-0.20260424101603-5ad6bdf70b02/go.mod h1:/rOa781xBykZhHK/I3QeHo92qdDKVmKZKF7s8qAEM/4=
+github.com/weppos/publicsuffix-go v0.50.4-0.20260821095816-b0fdb5c2d345 h1:hJZP+OOgu8pORqJKySfSrzEzMmyJUfG9/Khm/Jom0E8=
+github.com/weppos/publicsuffix-go v0.50.4-0.20260821095816-b0fdb5c2d345/go.mod h1:/rOa781xBykZhHK/I3QeHo92qdDKVmKZKF7s8qAEM/4=
 github.com/xhit/go-str2duration/v2 v2.1.0 h1:lxklc02Drh6ynqX+DdPyp5pCKLUQpRT8bp8Ydu2Bstc=
 github.com/xhit/go-str2duration/v2 v2.1.0/go.mod h1:ohY8p+0f07DiV6Em5LKB0s2YpLtXVyJfNt1+BlmyAsU=
 github.com/zmap/dns v1.1.70 h1:Vh1gNFmPucW0gYPy0sCxBLoHzwUpbxOEIwfq/r78QaE=
@@ -92,8 +92,8 @@ github.com/zmap/go-dns-root-anchors v0.0.0-20250422052150-ed414f41f7c4 h1:lL98zw
 github.com/zmap/go-dns-root-anchors v0.0.0-20250422052150-ed414f41f7c4/go.mod h1:W5CEzaf+B3Pg1hzUQotwQ2EBg7jB49DkmKuiNuWPO80=
 github.com/zmap/go-iptree v0.0.0-20260427234317-6edabe974d8a h1:/eGk4H48xsW4Abz2/w629IldpLdjnTuTSN8lBoW0Le0=
 github.com/zmap/go-iptree v0.0.0-20260427234317-6edabe974d8a/go.mod h1:9vp0bxqozzQwcjBwenEXfKVq8+mYbwHkQ1NF9Ap0DMw=
-github.com/zmap/zcrypto v0.0.0-20260426170728-e95752a6dfc1 h1:317pTB0eIhECMeuvtUhAtdfr5sJHcjr/zkQRfq/XpAM=
-github.com/zmap/zcrypto v0.0.0-20260426170728-e95752a6dfc1/go.mod h1:VKm3JJ9YsOEfr3+SirfeEbTNRa+s/mEXTe83vHwD+HQ=
+github.com/zmap/zcrypto v0.0.0-20260906175938-c60f6156e1ba h1:4CN5pvOWWuljiaNi79v747FSGLQUBPFJe/PLId4SF5A=
+github.com/zmap/zcrypto v0.0.0-20260906175938-c60f6156e1ba/go.mod h1:q7N4dwTU1frjgmnTIFxCyAC8mYz32ONxjkbch7whBzo=
 github.com/zmap/zdns/v2 v2.1.1 h1:dmdMcx30ezFtQfVR3h54068hCFSRkjcUwjnKzukfd/c=
 github.com/zmap/zdns/v2 v2.1.1/go.mod h1:yz3c3lRWj7h4ayNkoxhawlFDOQ9g4we+yC9GcnNwqx4=
 github.com/zmap/zflags v1.4.0-beta.1.0.20251126025438-ec78c6d2f8e9 h1:BZgsVcIPYSVdXlYFL6Ma0iNLbB/fhlyj6DaGwmppfTw=

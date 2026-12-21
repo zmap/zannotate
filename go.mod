@@ -36,10 +36,10 @@ require (
 	github.com/prometheus/client_model v0.6.2 // indirect
 	github.com/prometheus/common v0.67.5 // indirect
 	github.com/prometheus/procfs v0.20.1 // indirect
-	github.com/weppos/publicsuffix-go v0.50.4-0.20260424101603-5ad6bdf70b02 // indirect
+	github.com/weppos/publicsuffix-go v0.50.4-0.20260821095816-b0fdb5c2d345 // indirect
 	github.com/xhit/go-str2duration/v2 v2.1.0 // indirect
 	github.com/zmap/go-dns-root-anchors v0.0.0-20250422052150-ed414f41f7c4 // indirect
-	github.com/zmap/zcrypto v0.0.0-20260426170728-e95752a6dfc1 // indirect
+	github.com/zmap/zcrypto v0.0.0-20260906175938-c60f6156e1ba // indirect
 	github.com/zmap/zflags v1.4.0-beta.1.0.20251126025438-ec78c6d2f8e9 // indirect
 	github.com/zmap/zgrab2 v1.0.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
