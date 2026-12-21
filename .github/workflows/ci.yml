@@ -32,6 +32,8 @@ jobs:
         run: |
           go version
           make zannotate
+      - name: Build (Windows cross-compile)
+        run: GOOS=windows go build ./...
       - name: Unit Tests
         run: make test
   lint:
