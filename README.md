@@ -11,6 +11,7 @@ with network metadata. Right now this includes:
 | `--geoip2`    | MaxMind GeoIP2 city and geolocation data                                          |                   |         Yes         |
 | `--greynoise` | GreyNoise Psychic threat intelligence and CVE data                                | Yes (to download) |         Yes         |
 | `--ipinfo`    | IPInfo.io ASN and geolocation data                                                |                   |         Yes         |
+| `--netapi`    | NetAPI honeypot attacks of the last 48 hours (attack types, CVE, MITRE ATT&CK)    |                   |         Yes         |
 | `--rdap`      | RDAP (WHOIS successor) lookups (live)                                             |                   |                     |
 | `--rdns`      | Reverse DNS lookups (live)                                                        |                   |                     |
 | `--routing`   | BGP/Routing data from an MRT routing table                                        |                   |         Yes         |
@@ -23,6 +24,7 @@ with network metadata. Right now this includes:
 [GeoIP](#maxmind-geoip-asn-and-city-formerly-geoip2) &middot;
 [GreyNoise](#greynoise-psychic) &middot;
 [IPInfo.io](#ipinfoio) &middot;
+[NetAPI](#netapi) &middot;
 [RDAP](#rdap-whois-successor) &middot;
 [RDNS/Reverse DNS](#reverse-dns-rdns) &middot;
 [Routing/BGP](#bgp-routing-tables) &middot;
@@ -326,6 +328,43 @@ echo "171.67.71.209" | zannotate --geoasn --geoasn-database=/path-to-asn-file.mm
 
 ```json
 {"ip":"171.67.71.209","geoasn":{"asn":32,"org":"STANFORD"}}
+```
+
+### NetAPI
+
+[NetAPI](https://netapi.com/compromised-ips/) runs a network of honeypots and publishes the IPv4 addresses that attacked it in the last 48 hours.
+For every address the list has the types of attack with their CVE and MITRE ATT&CK technique IDs, the number of sensors the address hit, when it was first and last seen, its country, and its ASN.
+A port scan alone does not put an address on the list, and known research scanners are left out.
+
+No account or API key is needed. The list is updated every hour and licensed under CC BY 4.0.
+
+1. Download the list as a `.jsonl` file:
+
+```shell
+curl "https://netapi.com/api2/?method=compromised&dataset_type=ip&format=jsonl" -o /tmp/netapi-compromised-ips.jsonl
+```
+
+2. Test NetAPI data enrichment:
+
+> [!NOTE]
+> 192.0.2.1 stands for an address from the list. What results you see will depend on the data downloaded.
+
+```shell
+echo "192.0.2.1" | zannotate --netapi --netapi-database=/tmp/netapi-compromised-ips.jsonl
+```
+
+```json
+{"ip":"192.0.2.1","netapi":{"first_seen":"2026-12-28T02:44:39Z","last_seen":"2026-12-28T02:47:15Z","country":"TH","asn":64496,"as_name":"Example Network","sensors":2,"top_threat":"ms17-010-exploit","threats":[{"type":"ms17-010-exploit","name":"EternalBlue (MS17-010) exploit","family":"service-exploit","cve":"CVE-2017-0144","mitre":["T1210","T1190"],"first":"2026-12-28T02:44:39Z","last":"2026-12-28T02:47:15Z","days":1}]}}
+```
+
+Addresses that are not in the list get an empty result:
+
+```shell
+echo "1.1.1.1" | zannotate --netapi --netapi-database=/tmp/netapi-compromised-ips.jsonl
+```
+
+```json
+{"ip":"1.1.1.1","netapi":{}}
 ```
 
 ### RDAP (WHOIS successor)
